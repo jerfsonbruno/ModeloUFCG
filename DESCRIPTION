@@ -2,9 +2,9 @@ Package: modeloUFCG
 Type: Package
 Title: Modelo de Relatorio para UAest-UFCG
 Version: 0.6.0
-Date: 2019-09-05
+Date: 2026-12-07
 Author: Jerfson
-Maintainer: Marcus Nunes <marcus@marcusnunes.me>
+Maintainer: Jerfson Bruno <jerfson.bruno@upe.br>
 Depends:
   R (>= 3.5.0)
 Description: Um estilo de relatorio tipo 'Royal Society Open Science' 
